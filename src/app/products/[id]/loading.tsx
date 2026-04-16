@@ -1,0 +1,10 @@
+import { Spinner } from "@/components/ui/spinner";
+export default function Loading() {
+    return (
+        <>
+            <div className="flex min-h-screen items-center justify-center mt20">
+                <Spinner className="size-8 text-purple-500" />
+            </div>
+        </>
+    )
+}
